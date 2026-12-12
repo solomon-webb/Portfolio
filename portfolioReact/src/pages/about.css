@@ -1,0 +1,605 @@
+        /* ─────────────────────────────────────────
+           ABOUT PAGE — FULL LAYOUT STYLES
+        ───────────────────────────────────────── */
+
+        .abt-page { max-width: 1180px; margin: 0 auto; padding: 0 30px; }
+
+        /* ── HERO ── */
+        .abt-hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            padding: 80px 30px 50px;
+            max-width: 1180px;
+            margin: 40px auto;
+        }
+
+        .abt-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(201,12,139,0.12);
+            border: 1px solid rgba(201,12,139,0.35);
+            color: #C90C8B;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .abt-hero-title {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 16px;
+            color: #1a1a2e;
+        }
+
+        .abt-hero-title .pink { color: #C90C8B; display: block; }
+
+        .abt-hero-bio {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 22px;
+            max-width: 440px;
+        }
+
+        .abt-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+
+        .abt-meta-item {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 0.85rem;
+            color: #555;
+        }
+
+        .abt-meta-item i { color: #C90C8B; }
+
+        .abt-hero-btns {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .abt-btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: #C90C8B;
+            color: #fff;
+            padding: 12px 26px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            text-decoration: none;
+            transition: box-shadow 0.3s, transform 0.2s;
+        }
+
+        .abt-btn-primary:hover {
+            box-shadow: 0 0 22px rgba(201,12,139,0.5);
+            transform: translateY(-2px);
+        }
+
+        .abt-btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: transparent;
+            color: #C90C8B;
+            border: 2px solid #C90C8B;
+            padding: 11px 26px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 0.92rem;
+            text-decoration: none;
+            transition: background 0.3s, color 0.3s, transform 0.2s;
+        }
+
+        .abt-btn-outline:hover {
+            background: #C90C8B;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        /* Photo */
+        .abt-photo-wrap {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .abt-photo-frame {
+            width: 360px;
+            height: 420px;
+            border-radius: 18px;
+            border: 3px solid #C90C8B;
+            box-shadow: 0 0 40px rgba(201,12,139,0.35);
+            overflow: hidden;
+        }
+
+        .abt-photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: 50% 20%;
+            transform: scale(1.08);
+            transform-origin: 50% 20%;
+        }
+
+        .abt-dots-grid {
+            position: absolute;
+            top: -16px;
+            right: -24px;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 8px;
+            z-index: -1;
+        }
+
+        .abt-dots-grid span {
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: rgba(201,12,139,0.3);
+            display: block;
+        }
+
+        /* ── STATS ── */
+        .abt-stats {
+            max-width: 1180px;
+            margin: 0 auto 55px;
+            padding: 0 30px;
+        }
+
+        .abt-stats-inner {
+            background: #fff;
+            border: 1px solid rgba(0,0,0,0.07);
+            border-radius: 16px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            overflow: hidden;
+        }
+
+        .abt-stat-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 26px 28px;
+            border-right: 1px solid rgba(0,0,0,0.07);
+            transition: background 0.3s;
+        }
+
+        .abt-stat-item:last-child { border-right: none; }
+        .abt-stat-item:hover { background: rgba(201,12,139,0.04); }
+
+        .abt-stat-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .abt-stat-icon.pink   { background: rgba(201,12,139,0.12); color: #C90C8B; }
+        .abt-stat-icon.green  { background: rgba(62,207,142,0.12); color: #2ea87e; }
+        .abt-stat-icon.gold   { background: rgba(201,160,0,0.12);  color: #9a7a00; }
+        .abt-stat-icon.purple { background: rgba(120,80,255,0.12); color: #6030c0; }
+
+        .abt-stat-body strong {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #C90C8B;
+            display: block;
+            line-height: 1;
+        }
+
+        .abt-stat-body span {
+            font-size: 0.78rem;
+            color: #666;
+        }
+
+        /* ── WHO I AM / WHAT I DO ── */
+        .abt-mid {
+            max-width: 1180px;
+            margin: 0 auto 55px;
+            padding: 0 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .abt-card {
+            background: #fff;
+            border: 1px solid rgba(0,0,0,0.07);
+            border-radius: 18px;
+            padding: 34px 32px;
+        }
+
+        .abt-section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: #C90C8B;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .abt-card h2 {
+            font-size: 1.55rem;
+            font-weight: 800;
+            color: #1a1a2e;
+            margin-bottom: 14px;
+        }
+
+        .abt-card p {
+            font-size: 0.9rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 14px;
+        }
+
+        .abt-checklist {
+            list-style: none;
+            margin-top: 8px;
+        }
+
+        .abt-checklist li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.88rem;
+            color: #444;
+            margin-bottom: 9px;
+        }
+
+        .abt-checklist li i {
+            color: #C90C8B;
+            font-size: 0.85rem;
+        }
+
+        /* What I Do items */
+        .abt-do-list { display: flex; flex-direction: column; gap: 18px; }
+
+        .abt-do-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+
+        .abt-do-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background: rgba(201,12,139,0.1);
+            border: 1px solid rgba(201,12,139,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #C90C8B;
+            font-size: 1rem;
+            flex-shrink: 0;
+        }
+
+        .abt-do-text h4 {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 3px;
+        }
+
+        .abt-do-text p {
+            font-size: 0.83rem;
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* ── TIMELINE ── */
+        .abt-timeline-section {
+            max-width: 1180px;
+            margin: 0 auto 55px;
+            padding: 40px 30px;
+            background: #fff;
+            border-radius: 20px;
+            border: 1px solid rgba(0,0,0,0.07);
+        }
+
+        .abt-timeline-section h2 {
+            text-align: center;
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #1a1a2e;
+            margin-bottom: 36px;
+        }
+
+        .abt-timeline {
+            display: flex;
+            align-items: flex-start;
+            gap: 0;
+            position: relative;
+        }
+
+        .abt-timeline::before {
+            content: '';
+            position: absolute;
+            top: 22px;
+            left: 40px;
+            right: 40px;
+            height: 2px;
+            background: rgba(201,12,139,0.25);
+        }
+
+        .abt-tl-item {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            padding: 0 10px;
+        }
+
+        .abt-tl-dot {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #fff;
+            border: 2px solid #C90C8B;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #C90C8B;
+            font-size: 1rem;
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 0 14px rgba(201,12,139,0.2);
+        }
+
+        .abt-tl-year {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #C90C8B;
+            margin-bottom: 5px;
+        }
+
+        .abt-tl-item h4 {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 6px;
+        }
+
+        .abt-tl-item p {
+            font-size: 0.8rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* ── EDUCATION + INTERESTS ── */
+        .abt-bottom {
+            max-width: 1180px;
+            margin: 0 auto 55px;
+            padding: 0 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .abt-edu-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 22px;
+        }
+
+        .abt-edu-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #C90C8B;
+            flex-shrink: 0;
+            margin-top: 5px;
+        }
+
+        .abt-edu-info h4 {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 2px;
+        }
+
+        .abt-edu-info .abt-edu-sub {
+            font-size: 0.8rem;
+            color: #777;
+            margin-bottom: 4px;
+        }
+
+        .abt-edu-badge {
+            font-size: 0.74rem;
+            font-weight: 600;
+            padding: 2px 10px;
+            border-radius: 20px;
+        }
+
+        .abt-edu-badge.completed { background: rgba(62,207,142,0.15); color: #2ea87e; }
+        .abt-edu-badge.current   { background: rgba(201,12,139,0.12); color: #C90C8B; }
+
+        .abt-edu-info p {
+            font-size: 0.82rem;
+            color: #666;
+            line-height: 1.65;
+            margin-top: 6px;
+        }
+
+        /* Interests */
+        .abt-interests-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 8px;
+        }
+
+        .abt-interest-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .abt-interest-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: rgba(201,12,139,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #C90C8B;
+            font-size: 0.95rem;
+            flex-shrink: 0;
+        }
+
+        .abt-interest-text h4 {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 2px;
+        }
+
+        .abt-interest-text p {
+            font-size: 0.78rem;
+            color: #666;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        /* ── CTA BANNER ── */
+        .abt-cta {
+            max-width: 1180px;
+            margin: 0 auto 70px;
+            padding: 0 30px;
+        }
+
+        .abt-cta-inner {
+            background: #fff;
+            border: 1px solid rgba(0,0,0,0.07);
+            border-radius: 18px;
+            padding: 30px 36px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .abt-cta-left {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .abt-cta-avatar {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: rgba(201,12,139,0.1);
+            border: 2px solid rgba(201,12,139,0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #C90C8B;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .abt-cta-text h3 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-bottom: 3px;
+        }
+
+        .abt-cta-text p {
+            font-size: 0.84rem;
+            color: #666;
+        }
+
+        /* ─────────────────────────────────────
+           DARK MODE OVERRIDES
+        ───────────────────────────────────── */
+        body.dark-mode .abt-hero-title { color: #fff; }
+        body.dark-mode .abt-hero-bio,
+        body.dark-mode .abt-meta-item { color: #bbb; }
+
+        body.dark-mode .abt-stats-inner,
+        body.dark-mode .abt-card,
+        body.dark-mode .abt-timeline-section,
+        body.dark-mode .abt-cta-inner {
+            background: #11121C;
+            border-color: rgba(255,255,255,0.07);
+        }
+
+        body.dark-mode .abt-stat-item { border-color: rgba(255,255,255,0.07); }
+        body.dark-mode .abt-stat-body span,
+        body.dark-mode .abt-stat-icon.gold,
+        body.dark-mode .abt-stat-icon.purple { color: inherit; }
+        body.dark-mode .abt-stat-icon.gold   { color: #FFD700; }
+        body.dark-mode .abt-stat-icon.purple { color: #B464FF; }
+        body.dark-mode .abt-stat-body span   { color: #aaa; }
+
+        body.dark-mode .abt-card h2,
+        body.dark-mode .abt-do-text h4,
+        body.dark-mode .abt-tl-item h4,
+        body.dark-mode .abt-edu-info h4,
+        body.dark-mode .abt-interest-text h4,
+        body.dark-mode .abt-timeline-section h2,
+        body.dark-mode .abt-cta-text h3 { color: #fff; }
+
+        body.dark-mode .abt-card p,
+        body.dark-mode .abt-do-text p,
+        body.dark-mode .abt-tl-item p,
+        body.dark-mode .abt-edu-info p,
+        body.dark-mode .abt-interest-text p,
+        body.dark-mode .abt-cta-text p { color: #aaa; }
+
+        body.dark-mode .abt-checklist li { color: #ccc; }
+        body.dark-mode .abt-edu-info .abt-edu-sub { color: #999; }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .abt-hero { grid-template-columns: 1fr; text-align: center; padding: 60px 20px 40px; gap: 40px; }
+            .abt-photo-wrap { justify-content: center; }
+            .abt-meta { justify-content: center; }
+            .abt-hero-btns { justify-content: center; }
+            .abt-stats-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .abt-stat-body { min-width: 0; }
+            .abt-dots-grid { display: none; }
+            .abt-stat-item:nth-child(2) { border-right: 1px solid rgba(0,0,0,0.07); }
+            .abt-stat-item:nth-child(even) { border-right: none; }
+            .abt-mid, .abt-bottom { grid-template-columns: 1fr; }
+            .abt-timeline { flex-direction: column; align-items: flex-start; gap: 20px; }
+            .abt-timeline::before { display: none; }
+            .abt-tl-item { flex-direction: row; text-align: left; align-items: flex-start; gap: 16px; }
+            .abt-tl-dot { margin-bottom: 0; flex-shrink: 0; }
+        }
+
+        @media (max-width: 500px) {
+            .abt-stats-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .abt-stat-item { padding: 18px 14px; gap: 10px; }
+            .abt-stat-icon { width: 36px; height: 36px; border-radius: 10px; font-size: 1rem; }
+            .abt-photo-frame { width: min(300px, 100%); height: 360px; }
+            .abt-interests-grid { grid-template-columns: 1fr; }
+            .abt-cta-inner { flex-direction: column; }
+        }
